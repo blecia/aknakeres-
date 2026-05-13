@@ -43,6 +43,42 @@ function akna_jobbkatt(e){
     }
 }
 
+function csupanullalista(N, M) {
+    let lista = [];
+    for (let i = 0; i < N*M; i++) {
+        lista.push(0);
+    }
+    return lista;
+}
+function lista_feltoltese_aknakkal(aknak_szama, lista)
+{
+     for(let i = 0; i < aknak_szama; i++){
+        lista[i] = 1;
+    }
+}
+
+function keveres(lista){
+    let i = lista.lenght;
+    while(i!=0){
+        
+    }
+}
+
+function hajtogatas(lista, N, M){
+
+}
+
+/**
+ * Létrehoz egy 15x15-ös méretű mátrixot, amelyben véletlenszerűen vannak elszórva 1-esek (aknák) és 0-ák. 
+ * @param {number} aknak_szama - az aknák száma
+ * @returns {Array<Array<number>>} a 15x15-ös 0-1-mátrix
+ */
+function random_map_generalasa(aknak_szama, N, M){
+    let lista = csupanullalista(N, M);
+    lista_feltoltese_aknakkal(aknak_szama, lista);
+    keveres(lista);
+    return hajtogatas(lista, N, M);
+}
 
 let div_aknamezo = document.getElementById("aknamezo");
 console.log(div_aknamezo);
