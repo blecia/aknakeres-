@@ -9,7 +9,7 @@
 #aknamezo{
     display: grid;
     grid-template-columns: repeat(30,25px);
-    grid-template-rows: repeat(15, 25px);
+    grid-template-rows: repeat(16, 25px);
     gap: 0px;
 }
 .kattintott{
